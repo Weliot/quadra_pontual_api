@@ -1,0 +1,137 @@
+# ============================================================
+# SECRETS & ENVIRONMENT (MUST NOT COMMIT)
+# ============================================================
+
+# Main application.properties with real credentials
+src/main/resources/application.properties
+
+# Environment variables file (NEVER commit!)
+.env
+.env.local
+.env.*.local
+
+# BUT DO COMMIT examples with placeholder values
+!.env.example
+
+# ============================================================
+# IDE-SPECIFIC FILES
+# ============================================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.ipr
+*.iml
+
+# Eclipse / STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================
+# BUILD & RUNTIME
+# ============================================================
+
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.orig
+release.properties
+.flattened-pom.xml
+
+# Gradle
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+.gradle/
+
+# Application JAR files
+*.jar
+*.war
+*.ear
+*.class
+
+# ============================================================
+# DATABASE & LOGS
+# ============================================================
+
+# Database files
+*.h2.db
+*.mv.db
+*.sqlite
+*.db
+
+# Log files
+logs/
+*.log
+*.txt
+
+# ============================================================
+# OS FILES
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.Trash-*
+
+# ============================================================
+# TEMPORARY & BACKUP FILES
+# ============================================================
+
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# ============================================================
+# TEST COVERAGE & METRICS
+# ============================================================
+
+coverage/
+*.coverage
+.coverage.xml
+jacoco/
+jacoco.exec
+
+# ============================================================
+# DEPENDENCY CACHES
+# ============================================================
+
+.m2/
+.npm/
+node_modules/
